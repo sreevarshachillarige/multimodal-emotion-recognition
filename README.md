@@ -1,5 +1,7 @@
 # Multimodal Emotion Recognition
 
+**GitHub Repository**: [https://github.com/sreevarshachillarige/multimodal-emotion-recognition](https://github.com/sreevarshachillarige/multimodal-emotion-recognition)
+
 Classify 8 human emotions from the RAVDESS dataset using an Audio CNN + Text RNN, with Early and Late Fusion strategies.
 
 ## Dataset
